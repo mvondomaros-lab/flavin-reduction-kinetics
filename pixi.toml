@@ -1,0 +1,15 @@
+[workspace]
+name = "flavin-reduction-kinetics"
+channels = ["https://prefix.dev/conda-forge", "https://mvondomaros-lab.github.io/conda"]
+platforms = ["osx-arm64", "linux-64"]
+
+[tasks]
+analysis = "jupyter nbconvert --to notebook --execute --inplace kinetic_analysis.ipynb"
+
+[dependencies]
+python = "3.13.*"
+numpy = ">=2.2"
+scipy = ">=1.16"
+matplotlib = ">=3.10.6"
+mvdlib = ">=0.22"
+jupyterlab = ">=4"

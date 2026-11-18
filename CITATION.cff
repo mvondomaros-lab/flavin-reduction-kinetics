@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+type: software
+title: "flavin-reduction-kinetics"
+abstract: "Kinetic analysis of FAD and FMN reduction over Ni under H2 at pH 8 and pH 10."
+authors:
+  - family-names: "von Domaros"
+    given-names: "Michael"
+    affiliation: "Department of Chemistry, Philipps-University Marburg"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/mvondomaros-lab/flavin-reduction-kinetics"
+keywords:
+  - flavin
+  - reaction kinetics
+  - nickel
+  - hydrogenation

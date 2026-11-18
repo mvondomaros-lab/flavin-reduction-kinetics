@@ -1,0 +1,453 @@
+{
+  "description": "Fraction of reduced flavin after reaction over Ni under H2.",
+  "conditions": {
+    "flavin_concentration_mM": 4,
+    "volume_mL": 1,
+    "ni_mass_mg": 1.06,
+    "ni_amount_umol": 18,
+    "ni_particle_diameter_nm": 100,
+    "h2_pressure_bar": 5,
+    "temperature_C": 40
+  },
+  "reduced_fraction": "x = (A_max - A_sample) / (A_max - A_min), with A_min = A_max * m_max / m_min",
+  "variables": {
+    "A_sample": "absorbance of the sample",
+    "A_max": "absorbance of the same sample after reoxidation",
+    "m_max": "calibration factor of the oxidized flavin at the same pH",
+    "m_min": "calibration factor of the fully reduced flavin at the same pH"
+  },
+  "records": [
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 0.901385812977439,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 0.9513856874620479,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.892717972298643,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 1.0347399530617227,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 1.0238945082627011,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.44512347297533816,
+      "note": "stirring bar had smudge pattern on the vial's wall"
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 0.9452885314644422,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 0.9475822161774897,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.9737661701198912,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 1.0139893271904945,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 1.0227336140029293,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.9796266523580766,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.9924185189774489,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 0.9814771657729701,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.9706828146126751,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.9708932106524724,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 1.0116229645057737,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 6,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.9981707746342984,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 0.12135291974794497,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 0.11604727290704774,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.06577246560360682,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 0.03543072781623511,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 0.04169100017673301,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.05323635585077907,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 0.20682145596408116,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 0.3853291652627053,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.23053224621451485,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 0.15805406104283823,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 0.20129941098445386,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.23114885373816343,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.9754951298540697,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 0.9804568494313389,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.9817528566301178,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.9739879691824644,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 0.9631032774650303,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 8,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.9547331494451566,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 0.17919756579981017,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 0.09263863422019171,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.0741363922844537,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 1,
+      "reduced_fraction": 0.0713979196320512,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 2,
+      "reduced_fraction": 0.020613554551309237,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 300,
+      "replicate": 3,
+      "reduced_fraction": 0.03667381612699957,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 0.33756367963757206,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 0.2519030124206754,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.21115092078662112,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 1,
+      "reduced_fraction": 0.21137102521991163,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 2,
+      "reduced_fraction": 0.05809577266641221,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 900,
+      "replicate": 3,
+      "reduced_fraction": 0.19342150575054576,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.8995764414623476,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 0.9985127723579109,
+      "note": null
+    },
+    {
+      "flavin": "FAD",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.9957497354796342,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 1,
+      "reduced_fraction": 0.9856232051060027,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 2,
+      "reduced_fraction": 0.9856079704948395,
+      "note": null
+    },
+    {
+      "flavin": "FMN",
+      "pH": 10,
+      "time_s": 7200,
+      "replicate": 3,
+      "reduced_fraction": 0.988970236417764,
+      "note": null
+    }
+  ]
+}

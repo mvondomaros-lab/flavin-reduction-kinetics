@@ -1,0 +1,35 @@
+{
+  "upload_type": "software",
+  "title": "flavin-reduction-kinetics",
+  "description": "<p>Kinetic analysis of FAD and FMN reduction over Ni under H<sub>2</sub> at pH 8 and pH 10. The code is available under the MIT License and the data in <code>data/</code> under the Creative Commons Attribution 4.0 International License.</p>",
+  "creators": [
+    {
+      "name": "von Domaros, Michael",
+      "affiliation": "Department of Chemistry, Philipps-University Marburg"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Choudna, Assma",
+      "affiliation": "Department of Chemistry, Philipps-University Marburg",
+      "type": "Researcher"
+    },
+    {
+      "name": "Lehtinen, Oskari Jouko",
+      "affiliation": "Max Planck Institute for Terrestrial Microbiology",
+      "type": "DataCollector"
+    },
+    {
+      "name": "Henriques Pereira, Delfina Patricia",
+      "affiliation": "Max Planck Institute for Terrestrial Microbiology",
+      "type": "DataCollector"
+    },
+    {
+      "name": "Yasin, Medhin T.",
+      "affiliation": "Max Planck Institute for Terrestrial Microbiology",
+      "type": "DataCollector"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["flavin", "reaction kinetics", "nickel", "hydrogenation"]
+}
