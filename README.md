@@ -14,7 +14,8 @@ compares it with first-order, saturable, two-step and time-offset models.
 | `data/reduced_fractions.json` | Reduced flavin fractions of all replicates, with the experimental conditions |
 
 The data were measured by Oskari J. Lehtinen, Delfina P. Henriques Pereira and
-Medhin T. Yasin (Max Planck Institute for Terrestrial Microbiology, Marburg).
+Medhin T. Yasin under the supervision of Martina Preiner (Max Planck Institute for
+Terrestrial Microbiology, Marburg).
 The analysis builds on an initial kinetic model by Assma Choudna (Philipps-University
 Marburg).
 

@@ -28,6 +28,11 @@
       "name": "Yasin, Medhin T.",
       "affiliation": "Max Planck Institute for Terrestrial Microbiology",
       "type": "DataCollector"
+    },
+    {
+      "name": "Preiner, Martina",
+      "affiliation": "Max Planck Institute for Terrestrial Microbiology",
+      "type": "Supervisor"
     }
   ],
   "license": "MIT",
